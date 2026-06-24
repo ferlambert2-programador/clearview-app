@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils'
 import { motion } from 'framer-motion'
 import type { HTMLAttributes } from 'react'
 
-interface CardProps extends HTMLAttributes<HTMLDivElement> {
+interface CardProps extends Omit<HTMLAttributes<HTMLDivElement>, 'onDrag' | 'onDragStart' | 'onDragEnd'> {
   hover?: boolean
 }
 
